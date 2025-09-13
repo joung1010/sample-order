@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: app-order
+  profiles:
+    default: local
+  jpa:
+    hibernate:
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 1980
+
+logging:
+  level:
+    org.hibernate.orm.jdbc.bind: trace
